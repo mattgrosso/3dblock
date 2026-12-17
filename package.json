@@ -28,6 +28,7 @@
   },
   "resolutions": {
     "source-map-js": "^1.2.2",
-    "**/editorconfig/minimatch": "^9.0.9"
+    "**/editorconfig/minimatch": "^9.0.9",
+    "**/vitest/vite": "7.3.8"
   }
 }
